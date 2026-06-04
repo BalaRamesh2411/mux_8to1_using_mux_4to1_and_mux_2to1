@@ -1,0 +1,103 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/balar_ku1rb7l/OneDrive/Documents/Quality_throught/Mux/Mux_8to1/mux_8to1_using_mux_4to1_and_mux_2to1
+T_opt
+!s110 1780586660
+VERV`=J61;UJPGXbNgTn;02
+04 2 4 work tb fast 0
+=2-38d57a30ae5d-6a2198a3-3a6-37a4
+o-quiet -auto_acc_if_foreign -work work +acc
+Z1 tCvgOpt 0
+n@_opt
+OL;O;10.6d;65
+vmux_2to1
+Z2 !s110 1780586659
+!i10b 1
+!s100 X>jA<[>7@Z^NYk?NPmoT20
+I?ECZkFc?UAlFV2GV]jH?a3
+Z3 VDg1SIo80bB@j0V0VzS_@n1
+R0
+w1780580606
+8mux_2to1.v
+Fmux_2to1.v
+L0 1
+Z4 OL;L;10.6d;65
+r1
+!s85 0
+31
+Z5 !s108 1780586659.000000
+Z6 !s107 mux_4to1.v|mux_2to1.v|mux_8to1.v|mux_8to1_tb.v|
+Z7 !s90 -reportprogress|300|mux_8to1_tb.v|
+!i113 0
+Z8 o-L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R1
+vmux_4to1
+R2
+!i10b 1
+!s100 Oa]0XWWbVOz52Nl=3d:Ez1
+I>QFzHF=J1O0nI`H5d^ZDi2
+R3
+R0
+w1780586141
+8mux_4to1.v
+Fmux_4to1.v
+L0 1
+R4
+r1
+!s85 0
+31
+R5
+R6
+R7
+!i113 0
+R8
+R1
+vmux_8to1
+R2
+!i10b 1
+!s100 nf0eFb1OMEmJ7o=g2g9aT2
+IX^BcXhO>bYjoQRME96GNP3
+R3
+R0
+w1780586653
+8mux_8to1.v
+Fmux_8to1.v
+L0 4
+R4
+r1
+!s85 0
+31
+R5
+R6
+R7
+!i113 0
+R8
+R1
+vtb
+R2
+!i10b 1
+!s100 QJR8lSK9jMVBNa_]IL>@K2
+ILfXQmJ;J`Efilg9GJDe1m1
+R3
+R0
+w1780586577
+8mux_8to1_tb.v
+Fmux_8to1_tb.v
+L0 2
+R4
+r1
+!s85 0
+31
+R5
+R6
+R7
+!i113 0
+R8
+R1
